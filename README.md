@@ -94,6 +94,18 @@ This repository is the public-facing product overview. It is not the application
 - [اصول یکپارچه‌سازی و قابلیت اطمینان](docs/architecture/integration-and-reliability.md)
 - [اصول امنیت و اعتماد](docs/architecture/security-and-trust.md)
 
+## Roadmap and project status | نقشه راه و وضعیت پروژه
+
+- [Product roadmap](docs/roadmap/README.md)
+- [Development roadmap](docs/roadmap/development-roadmap.md)
+- [Project status](docs/roadmap/project-status.md)
+- [Open product decisions](docs/roadmap/open-decisions.md)
+
+- [نقشه راه محصول](docs/roadmap/README.md)
+- [نقشه راه توسعه](docs/roadmap/development-roadmap.md)
+- [وضعیت پروژه](docs/roadmap/project-status.md)
+- [تصمیم‌های باز محصول](docs/roadmap/open-decisions.md)
+
 ## Public information boundary | مرز اطلاعات عمومی
 
 Only reviewed, high-level product information belongs here. Internal source code, credentials, private API details, database structures, operational configuration, and proprietary implementation or security details are intentionally excluded.
