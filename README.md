@@ -106,6 +106,24 @@ This repository is the public-facing product overview. It is not the application
 - [وضعیت پروژه](docs/roadmap/project-status.md)
 - [تصمیم‌های باز محصول](docs/roadmap/open-decisions.md)
 
+## Governance and collaboration | راهبری و همکاری
+
+- [Governance overview](docs/governance/README.md)
+- [Product principles and decision-making](docs/governance/product-principles.md)
+- [Feedback and feature requests](docs/governance/feedback-and-feature-requests.md)
+- [Bug reporting](docs/governance/bug-reporting.md)
+- [Contribution guidelines](docs/governance/contributing.md)
+- [Versioning and release communication](docs/governance/versioning-and-releases.md)
+- [Security reporting](docs/governance/security-reporting.md)
+
+- [نمای کلی راهبری](docs/governance/README.md)
+- [اصول محصول و تصمیم‌گیری](docs/governance/product-principles.md)
+- [بازخورد و درخواست قابلیت](docs/governance/feedback-and-feature-requests.md)
+- [گزارش خطا](docs/governance/bug-reporting.md)
+- [راهنمای مشارکت](docs/governance/contributing.md)
+- [نسخه‌بندی و اطلاع‌رسانی انتشار](docs/governance/versioning-and-releases.md)
+- [گزارش مسائل امنیتی](docs/governance/security-reporting.md)
+
 ## Public information boundary | مرز اطلاعات عمومی
 
 Only reviewed, high-level product information belongs here. Internal source code, credentials, private API details, database structures, operational configuration, and proprietary implementation or security details are intentionally excluded.
