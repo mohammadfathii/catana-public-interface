@@ -78,6 +78,22 @@ This repository is the public-facing product overview. It is not the application
 - [تجربه‌های خرید سازمانی و مصرف‌کننده](docs/product/b2b-and-b2c-experience.md)
 - [وضعیت قابلیت‌ها و مسیر محصول](docs/product/capability-status.md)
 
+## Architecture overview | نمای کلی معماری
+
+- [Architecture overview](docs/architecture/architecture-overview.md)
+- [Modular architecture principles](docs/architecture/modular-architecture-principles.md)
+- [Domain responsibilities](docs/architecture/domain-responsibilities.md)
+- [Multi-business participation and data isolation](docs/architecture/multi-business-isolation.md)
+- [Integration and reliability principles](docs/architecture/integration-and-reliability.md)
+- [Security and trust principles](docs/architecture/security-and-trust.md)
+
+- [نمای کلی معماری](docs/architecture/architecture-overview.md)
+- [اصول معماری ماژولار](docs/architecture/modular-architecture-principles.md)
+- [مسئولیت‌های حوزه‌های کسب‌وکار](docs/architecture/domain-responsibilities.md)
+- [مشارکت چند کسب‌وکار و جداسازی داده‌ها](docs/architecture/multi-business-isolation.md)
+- [اصول یکپارچه‌سازی و قابلیت اطمینان](docs/architecture/integration-and-reliability.md)
+- [اصول امنیت و اعتماد](docs/architecture/security-and-trust.md)
+
 ## Public information boundary | مرز اطلاعات عمومی
 
 Only reviewed, high-level product information belongs here. Internal source code, credentials, private API details, database structures, operational configuration, and proprietary implementation or security details are intentionally excluded.
