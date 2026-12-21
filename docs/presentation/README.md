@@ -2,6 +2,12 @@
 
 ## English
 
+![Catana conceptual product mockup](catana-product-concept.svg)
+
+> **Concept only:** this illustration is a fictional product mockup, not a screenshot of a released or currently available application.
+>
+> **مفهومی:** این تصویر یک ماکاپ فرضی از محصول است و اسکرین‌شات برنامه منتشرشده یا در دسترس فعلی نیست.
+
 Catana is exploring a connected commerce experience for independent businesses and the people and organizations that buy from them.
 
 The product direction brings together:
