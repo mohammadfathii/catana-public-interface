@@ -62,6 +62,22 @@ This repository is the public-facing product overview. It is not the application
 - [چرخه عمر سفارش](docs/workflows/order-lifecycle.md)
 - [پرداخت و تسویه](docs/workflows/payment-and-settlement.md)
 
+## Product capabilities and experience | قابلیت‌ها و تجربه محصول
+
+- [Product capabilities](docs/product/capabilities.md)
+- [Provider storefront experience](docs/product/storefront-experience.md)
+- [Customer and business account experience](docs/product/customer-experience.md)
+- [Business management capabilities](docs/product/business-management.md)
+- [B2B and B2C experiences](docs/product/b2b-and-b2c-experience.md)
+- [Capability status and product direction](docs/product/capability-status.md)
+
+- [قابلیت‌های محصول](docs/product/capabilities.md)
+- [تجربه فروشگاه مستقل ارائه‌دهنده](docs/product/storefront-experience.md)
+- [تجربه حساب مشتری و کسب‌وکار](docs/product/customer-experience.md)
+- [قابلیت‌های مدیریت کسب‌وکار](docs/product/business-management.md)
+- [تجربه‌های خرید سازمانی و مصرف‌کننده](docs/product/b2b-and-b2c-experience.md)
+- [وضعیت قابلیت‌ها و مسیر محصول](docs/product/capability-status.md)
+
 ## Public information boundary | مرز اطلاعات عمومی
 
 Only reviewed, high-level product information belongs here. Internal source code, credentials, private API details, database structures, operational configuration, and proprietary implementation or security details are intentionally excluded.
