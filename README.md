@@ -42,6 +42,26 @@ This repository is the public-facing product overview. It is not the application
 - [مسئله و راهکار](docs/vision/problem-and-solution.md)
 - [مخاطبان هدف](docs/vision/target-audience.md)
 
+## Business model and workflows | مدل کسب‌وکار و فرایندها
+
+- [Business model](docs/business/business-model.md)
+- [Marketplace model](docs/business/marketplace-model.md)
+- [Provider model](docs/business/provider-model.md)
+- [Revenue model (exploratory)](docs/business/revenue-model.md)
+- [Provider registration](docs/workflows/provider-registration.md)
+- [Purchasing and checkout](docs/workflows/purchasing-and-checkout.md)
+- [Order lifecycle](docs/workflows/order-lifecycle.md)
+- [Payment and settlement](docs/workflows/payment-and-settlement.md)
+
+- [مدل کسب‌وکار](docs/business/business-model.md)
+- [مدل بازارگاه](docs/business/marketplace-model.md)
+- [مدل ارائه‌دهنده](docs/business/provider-model.md)
+- [مدل درآمدی (در حال بررسی)](docs/business/revenue-model.md)
+- [فرایند عضویت ارائه‌دهنده](docs/workflows/provider-registration.md)
+- [خرید و تسویه سفارش](docs/workflows/purchasing-and-checkout.md)
+- [چرخه عمر سفارش](docs/workflows/order-lifecycle.md)
+- [پرداخت و تسویه](docs/workflows/payment-and-settlement.md)
+
 ## Public information boundary | مرز اطلاعات عمومی
 
 Only reviewed, high-level product information belongs here. Internal source code, credentials, private API details, database structures, operational configuration, and proprietary implementation or security details are intentionally excluded.
