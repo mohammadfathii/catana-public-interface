@@ -8,6 +8,18 @@ Catana is a product initiative exploring how independent business storefronts, a
 
 کاتانا محصولی در حوزه تجارت و مدیریت کسب‌وکار است که با هدف ایجاد تجربه‌ای یکپارچه میان فروشگاه مستقل کسب‌وکارها، بازارگاه مرکزی و قابلیت‌های کاربردی مدیریت کسب‌وکار شکل گرفته است. هدف آن کمک به کسب‌وکارها برای معرفی و مدیریت محصولات و فعالیت‌های تجاری و فراهم‌کردن تجربه‌ای منسجم‌تر برای خریداران سازمانی و مصرف‌کنندگان است.
 
+## Explore Catana | آشنایی با کاتانا
+
+- [Product presentation](docs/presentation/README.md)
+- [Catana ecosystem overview](docs/presentation/ecosystem-overview.md)
+- [Frequently asked questions](docs/presentation/faq.md)
+- [Introduction for potential partners](docs/presentation/partner-introduction.md)
+
+- [معرفی محصول](docs/presentation/README.md)
+- [نمای کلی زیست‌بوم کاتانا](docs/presentation/ecosystem-overview.md)
+- [پرسش‌های متداول](docs/presentation/faq.md)
+- [معرفی برای شرکای بالقوه](docs/presentation/partner-introduction.md)
+
 ## What Catana is exploring | کاتانا چه مسیری را دنبال می‌کند؟
 
 - **Business storefronts:** an independent online presence for each participating business.
