@@ -1,5 +1,9 @@
 # Catana
 
+![Catana conceptual product mockup](docs/presentation/catana-product-concept.svg)
+
+> **Concept illustration / تصویر مفهومی:** This is a fictional product mockup, not a screenshot of an available application. / این تصویر ماکاپ فرضی است و اسکرین‌شات برنامه در دسترس نیست.
+
 **A connected commerce and business-management platform for businesses of different sizes.**
 
 **کاتانا؛ پلتفرمی یکپارچه برای تجارت و مدیریت کسب‌وکارها در اندازه‌های مختلف.**
