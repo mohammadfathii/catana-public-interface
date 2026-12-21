@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Catana product concept / مفهوم محصول کاتانا</title>
+<desc id="desc">Conceptual storefront and business dashboard mockup. Not a screenshot of an available product.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7fb"/><stop offset="1" stop-color="#e9eef6"/></linearGradient>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#243b70"/><stop offset="1" stop-color="#4966a6"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#14213d" flood-opacity=".10"/></filter>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<text x="72" y="76" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#17233d">CATANA</text>
+<text x="72" y="110" font-family="Arial,sans-serif" font-size="17" fill="#53627c">Connected commerce · Product concept / مفهوم محصول</text>
+<rect x="1080" y="50" width="288" height="42" rx="21" fill="#fff" stroke="#d7deea"/>
+<text x="1224" y="77" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#40516e">CONCEPT MOCKUP · NOT LIVE</text>
+<!-- storefront panel -->
+<rect x="72" y="150" width="810" height="680" rx="22" fill="#fff" filter="url(#shadow)"/>
+<rect x="72" y="150" width="810" height="64" rx="22" fill="#fff"/>
+<path d="M72 192V214H882V192" fill="#fff"/>
+<text x="110" y="191" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#22365f">Catana Market</text>
+<text x="460" y="190" font-family="Arial,sans-serif" font-size="14" fill="#5c6b84">Discover</text>
+<text x="560" y="190" font-family="Arial,sans-serif" font-size="14" fill="#5c6b84">Businesses</text>
+<text x="680" y="190" font-family="Arial,sans-serif" font-size="14" fill="#5c6b84">Sign in</text>
+<rect x="104" y="238" width="746" height="214" rx="18" fill="url(#hero)"/>
+<text x="142" y="294" font-family="Arial,sans-serif" font-size="16" fill="#cbd7f3">DISCOVER INDEPENDENT BUSINESSES</text>
+<text x="142" y="344" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#fff">Good businesses.</text>
+<text x="142" y="386" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#fff">Connected commerce.</text>
+<rect x="142" y="407" width="144" height="30" rx="15" fill="#fff"/>
+<text x="214" y="427" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2d477e">Explore products</text>
+<text x="108" y="494" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#22314d">Featured businesses</text>
+<text x="108" y="521" font-family="Arial,sans-serif" font-size="13" fill="#77839a">A shared discovery experience across independent merchants</text>
+<!-- cards -->
+<g filter="url(#shadow)">
+<rect x="108" y="548" width="226" height="236" rx="14" fill="#fff" stroke="#e5eaf2"/>
+<rect x="350" y="548" width="226" height="236" rx="14" fill="#fff" stroke="#e5eaf2"/>
+<rect x="592" y="548" width="226" height="236" rx="14" fill="#fff" stroke="#e5eaf2"/>
+</g>
+<rect x="124" y="564" width="194" height="122" rx="10" fill="#e9edf5"/>
+<path d="M145 658L184 604L220 640L245 615L299 674H145Z" fill="#c3cede"/>
+<circle cx="274" cy="594" r="13" fill="#d6dfec"/>
+<rect x="366" y="564" width="194" height="122" rx="10" fill="#f1e8dc"/>
+<path d="M385 671L420 613L450 640L481 592L540 671Z" fill="#d9c5a8"/>
+<rect x="608" y="564" width="194" height="122" rx="10" fill="#e2eee8"/>
+<circle cx="705" cy="620" r="38" fill="#b6d4c5"/><path d="M666 664Q705 615 744 664" fill="#8fb9a5"/>
+<g font-family="Arial,sans-serif" fill="#263650">
+<text x="124" y="718" font-size="15" font-weight="700">Northline Supply</text><text x="124" y="743" font-size="12" fill="#748198">Business supplies</text>
+<text x="366" y="718" font-size="15" font-weight="700">Terra Goods</text><text x="366" y="743" font-size="12" fill="#748198">Home and lifestyle</text>
+<text x="608" y="718" font-size="15" font-weight="700">Greenfield Trade</text><text x="608" y="743" font-size="12" fill="#748198">Wholesale products</text>
+</g>
+<!-- dashboard panel -->
+<rect x="918" y="150" width="450" height="680" rx="22" fill="#fff" filter="url(#shadow)"/>
+<text x="954" y="194" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#22365f">Business workspace</text>
+<text x="954" y="222" font-family="Arial,sans-serif" font-size="13" fill="#77839a">A conceptual view for participating merchants</text>
+<rect x="954" y="252" width="378" height="90" rx="13" fill="#f2f5fa"/>
+<text x="978" y="283" font-family="Arial,sans-serif" font-size="13" fill="#66748a">Store status</text>
+<text x="978" y="316" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#2a466f">Your business, your space</text>
+<text x="954" y="386" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#263650">Overview</text>
+<g>
+<rect x="954" y="408" width="176" height="96" rx="12" fill="#f7f8fb" stroke="#e7ebf2"/>
+<rect x="1150" y="408" width="182" height="96" rx="12" fill="#f7f8fb" stroke="#e7ebf2"/>
+<text x="974" y="439" font-family="Arial,sans-serif" font-size="12" fill="#78849a">Products</text><text x="974" y="476" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#2c4777">Catalogue</text>
+<text x="1170" y="439" font-family="Arial,sans-serif" font-size="12" fill="#78849a">Orders</text><text x="1170" y="476" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#2c4777">Activity</text>
+</g>
+<text x="954" y="552" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#263650">Business tools</text>
+<g font-family="Arial,sans-serif">
+<rect x="954" y="574" width="378" height="54" rx="10" fill="#fff" stroke="#e6eaf1"/><circle cx="980" cy="601" r="10" fill="#dce6f6"/><text x="1004" y="606" font-size="14" fill="#3b4c68">Product and catalogue management</text>
+<rect x="954" y="642" width="378" height="54" rx="10" fill="#fff" stroke="#e6eaf1"/><circle cx="980" cy="669" r="10" fill="#dceee5"/><text x="1004" y="674" font-size="14" fill="#3b4c68">Order and sales activity</text>
+<rect x="954" y="710" width="378" height="54" rx="10" fill="#fff" stroke="#e6eaf1"/><circle cx="980" cy="737" r="10" fill="#f3e7d8"/><text x="1004" y="742" font-size="14" fill="#3b4c68">Business profile and settings</text>
+</g>
+<text x="720" y="872" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#6d7890">Illustrative product direction only — UI, labels, and sample businesses are fictional.</text>
+</svg>
