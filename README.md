@@ -12,6 +12,16 @@ Catana is a product initiative exploring how independent business storefronts, a
 
 کاتانا محصولی در حوزه تجارت و مدیریت کسب‌وکار است که با هدف ایجاد تجربه‌ای یکپارچه میان فروشگاه مستقل کسب‌وکارها، بازارگاه مرکزی و قابلیت‌های کاربردی مدیریت کسب‌وکار شکل گرفته است. هدف آن کمک به کسب‌وکارها برای معرفی و مدیریت محصولات و فعالیت‌های تجاری و فراهم‌کردن تجربه‌ای منسجم‌تر برای خریداران سازمانی و مصرف‌کنندگان است.
 
+## Public website | وب‌سایت عمومی
+
+**[Open the Catana website](https://mohammadfathii.github.io/catana-public-interface/)**
+
+**[مشاهده وب‌سایت کاتانا](https://mohammadfathii.github.io/catana-public-interface/)**
+
+The site is a bilingual, responsive product introduction. GitHub Pages must be enabled with **Settings → Pages → Source: GitHub Actions** before the public URL becomes available. See the [deployment guide](docs/presentation/website-deployment.md).
+
+این وب‌سایت، معرفی دوزبانه و واکنش‌گرای محصول است. برای فعال شدن نشانی عمومی، ابتدا GitHub Pages را از مسیر **Settings → Pages → Source: GitHub Actions** فعال کنید. [راهنمای انتشار](docs/presentation/website-deployment.md) را ببینید.
+
 ## Explore Catana | آشنایی با کاتانا
 
 - [Product presentation](docs/presentation/README.md)
