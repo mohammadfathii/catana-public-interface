@@ -43,3 +43,9 @@ The public overview does not specify technologies, infrastructure, source layout
 - فراهم‌کردن امکان تکامل قابلیت‌ها بدون وابستگی غیرضروری.
 
 این نمای عمومی، فناوری‌ها، زیرساخت، چیدمان کد یا وضعیت پیاده‌سازی را مشخص نمی‌کند.
+
+## Architecture diagrams | نمودارهای معماری
+
+See the [architecture diagrams index](diagrams.md) for conceptual views of the platform context, capability map, provider isolation, and commerce journey.
+
+برای مشاهده نمودارهای مفهومی بستر پلتفرم، نقشه قابلیت‌ها، جداسازی ارائه‌دهندگان و مسیر تجارت، به [فهرست نمودارهای معماری](diagrams.md) مراجعه کنید.
